@@ -1,0 +1,1 @@
+ALTER TABLE public.scheduled_videos ADD COLUMN IF NOT EXISTS metadata jsonb;

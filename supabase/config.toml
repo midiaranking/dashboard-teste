@@ -1,0 +1,22 @@
+project_id = "yeggtktgemrdlmpaxrqn"
+
+[functions.social-oauth-callback]
+verify_jwt = false
+
+[functions.social-cron-publisher]
+verify_jwt = false
+
+[functions.wp-stats-refresh]
+verify_jwt = false
+
+[functions.maa-collect-cron]
+verify_jwt = false
+
+[functions.video-queue-worker]
+verify_jwt = false
+
+[functions.video-download]
+verify_jwt = false
+
+[functions.buffer-status-sync]
+verify_jwt = false
